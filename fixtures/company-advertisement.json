@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "kind": "advertisement",
+  "slug": "example-student-bookshop-ad",
+  "locale": "en",
+  "title": "Example campus bookshop announcement",
+  "revision": 1,
+  "approval": { "role": "commercial-reviewer", "revision": 1 },
+  "sponsor": "Example Campus Bookshop",
+  "compensated": true,
+  "disclosure": { "en": "Advertisement", "de": "Anzeige" },
+  "destination": "https://bookshop.example.invalid/announcement",
+  "terms": "Synthetic example. No real advertisement or purchase.",
+  "startsAt": "2027-01-01T08:00:00Z",
+  "endsAt": "2027-01-31T18:00:00Z"
+}

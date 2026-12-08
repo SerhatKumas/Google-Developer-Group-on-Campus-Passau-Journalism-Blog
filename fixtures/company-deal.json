@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "kind": "deal",
+  "slug": "example-student-repair-offer",
+  "locale": "en",
+  "title": "Example student bicycle repair offer",
+  "revision": 2,
+  "approval": { "role": "commercial-reviewer", "revision": 2 },
+  "sponsor": "Example Repair Shop",
+  "compensated": false,
+  "disclosure": { "en": "Company offer", "de": "Firmenangebot" },
+  "destination": "https://repair.example.invalid/offer",
+  "terms": "Synthetic example for one repair service with a valid student ID.",
+  "startsAt": "2027-02-01T08:00:00Z",
+  "endsAt": "2027-02-28T18:00:00Z"
+}
